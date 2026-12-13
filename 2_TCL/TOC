@@ -1,9 +1,6 @@
-# 2_TCL - 목차
-반도체 설계 자동화를 위한 TCL 스크립팅
-
-1. 01_hello        : puts, 주석, 실행 방법
-2. 02_variables    : set, incr, append, info exists, unset, env
-3. 03_substitution : $ 변수 치환, [ ] 명령 치환, \ 백슬래시 치환, " " 와 { }
-4. 04_expr         : 산술·논리 연산, 수학 함수, 삼항 연산자, format, 비트 연산
-5. 05_if_switch    : if / elseif / else, switch, -glob
-6. 06_loops        : while, for, foreach, break, continue, 중첩 반복
+01_hello.tcl
+02_variables.tcl
+03_substitution.tcl
+04_expr.tcl
+05_if_switch.tcl
+06_loops.tcl
