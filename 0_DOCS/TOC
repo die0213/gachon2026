@@ -1,0 +1,5 @@
+# 0_DOCS - 목차
+기술 문서와 참고 자료를 모아 두는 곳
+
+- Git 기본 사용법 (status → add → commit → push / clone, pull)
+- SSH 키 설정 (공개키 id_rsa.pub 등록)
